@@ -9,7 +9,7 @@
 
 ## Gustavo Betarelli Leite
 
-**Ciência da Computação | UI/UX Design & Desenvolvimento de Software**
+**Ciência da Computação | UI/UX, Game Design & Desenvolvimento**
 
 Estudante de Ciência da Computação na Universidade Anhembi Morumbi, com mais de 5 anos de experiência profissional em Design Visual (incluindo Iron Studios e Tibério Construções) e formação prévia como Bacharel em Design de Games.
 
@@ -42,7 +42,7 @@ Atuo na ponte entre experiência do usuário, concepção de produtos digitais e
 
 ## Gustavo Betarelli Leite
 
-**Computer Science | UI/UX Design & Software Development**
+**Computer Science | UI/UX, Game Design & Software Development**
 
 Computer Science undergraduate at Universidade Anhembi Morumbi (São Paulo, Brazil) with 5+ years of professional Visual Design experience (including Iron Studios and Tibério Construções) and a previous B.A. in Game Design.
 
